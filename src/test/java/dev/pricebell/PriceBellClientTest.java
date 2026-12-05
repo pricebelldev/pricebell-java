@@ -282,10 +282,10 @@ class PriceBellClientTest {
   @Test
   void readsNestedErrorMessage() {
     PriceBellClient failing = PriceBellClient.builder().apiKey("k").maxRetries(0).transport(request ->
-        json(402, "{\"error\":{\"code\":\"rate_limited\",\"message\":\"No credits left\"}}")).build();
+        json(402, "{\"error\":{\"code\":\"api_limit\",\"message\":\"No credits left\"}}")).build();
     PriceBellApiException error = assertThrows(PriceBellApiException.class, () -> failing.request("GET", "/account", Map.of()));
     assertEquals("No credits left", error.errorMessage());
-    assertEquals("rate_limited", error.errorCode());
+    assertEquals("api_limit", error.errorCode());
     client.searchGoogleShopping(SearchGoogleShoppingParams.builder().query("airpods pro 2").build());
   }
 

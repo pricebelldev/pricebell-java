@@ -35,7 +35,7 @@ public final class PriceBellApiException extends PriceBellException {
   }
 
   /**
-   * The API's error code ({@code error.code} of the JSON body, such as "rate_limited", "not_found" or
+   * The API's error code ({@code error.code} of the JSON body, such as "api_limit", "not_found" or
    * "rate_limited"), or null when the body has none.
    */
   public String errorCode() {

@@ -79,7 +79,7 @@ try {
 | `PriceBellConfigurationException` | Missing API key, invalid options or unsupported method. |
 | `PriceBellSerializationException` | A required parameter is missing or a value can't be sent. |
 | `PriceBellTransportException` | Network failure, timeout or interruption. |
-| `PriceBellApiException` | Non-2xx status (`status()`, `errorMessage()`, `errorCode()` such as `rate_limited`, `responseBody()`, `rawResponse()`). |
+| `PriceBellApiException` | Non-2xx status (`status()`, `errorMessage()`, `errorCode()` such as `api_limit`, `responseBody()`, `rawResponse()`). |
 | `PriceBellResponseDecodingException` | A success response could not be decoded. |
 
 All of them extend the unchecked `PriceBellException`.
