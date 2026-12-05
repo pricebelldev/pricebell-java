@@ -26,14 +26,14 @@ Then add it to your project. Maven:
 <dependency>
   <groupId>dev.pricebell</groupId>
   <artifactId>pricebell</artifactId>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
 </dependency>
 ```
 
 Gradle, with `mavenLocal()` in your repositories:
 
 ```kotlin
-implementation("dev.pricebell:pricebell:0.1.0")
+implementation("dev.pricebell:pricebell:0.3.0")
 ```
 
 ## Get your API key
